@@ -1,4 +1,4 @@
-#### 原理
+#### 架构
 ![image.png](https://upload-images.jianshu.io/upload_images/9387746-aa23b776ab1f3a3a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 #### 使用
 - 简单使用
