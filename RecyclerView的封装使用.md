@@ -237,7 +237,7 @@ mRecyclerView.showContentView();
 mRecyclerView.setOnRetryClickListener(v -> ToastUtils.showShort("正在重新请求接口..."));
 ```
 
-#### 5、Recyclerview的悬浮和分组
+#### 五、Recyclerview的悬浮和分组
 ①、LinearLayout分组
 大家只需要适配器去继承BaseGroupRecyclerAdapter就可以了
 一共有三个方法：构造方法，converHead，convert
@@ -341,7 +341,7 @@ public class SuspenisonItemDecoration extends BaseSuspenisonItemDecoration<Group
 首先大家需要进行分组，分组方法使用刚才我介绍的GridlayoutManager中的分组,随后大家和刚才LinearLayoutManger悬浮使用方式一样即可,勿忘调用adjustSpanSize方法
 
 
-#### 五、ItemTouchHelper实现拖拽和删除
+#### 六、ItemTouchHelper实现拖拽和删除
 大家只需要继承BaseItemTouchHelper就可以了，只需要就参数传进去就好
  for example
 ```
