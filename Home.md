@@ -25,7 +25,7 @@
 - [仿老版今日头条的TableLayout](https://github.com/Peakmain/BasicUI/wiki/仿老版今日头条的TableLayout)
 - [多条目菜单筛选](https://github.com/Peakmain/BasicUI/wiki/多条目菜单筛选)
 - [图片文件选择库的封装](https://github.com/Peakmain/BasicUI/wiki/图片文件选择库的封装)
-- [图片预览库的封装](https://github.com/Peakmain/BasicUI/wiki/图片预览库的封装)
+- [图片预览库的封装](https://github.com/Peakmain/BasicUI/wiki/图片文件选择库的封装#图片预览控件封装)
 - [选择器的封装](https://github.com/Peakmain/BasicUI/wiki/选择器的封装)
 #### 工具类使用
 - [ndk实现图片压缩](https://github.com/Peakmain/BasicUI/wiki/ndk实现图片压缩)
