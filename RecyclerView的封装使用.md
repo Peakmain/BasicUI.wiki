@@ -1,3 +1,5 @@
+
+
 #### 一、单布局继承于 CommonRecyclerAdapter<T>,其中需要的方法是
 ```
 public CommonRecyclerAdapter(Context context, List<T> data, int layoutId) {}
@@ -46,6 +48,11 @@ for example:
     }
 ```
 #### 三、recyclerview实现下拉刷新、加载更多和多状态布局
+##### 效果
+![RecyclerView实现下拉刷新和加载1.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/RecyclerView实现下拉刷新和加载1.gif)&emsp;
+![RecyclerView实现下拉刷新和加载更多2.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/RecyclerView实现下拉刷新和加载更多2.gif)&emsp;!
+
+##### 使用
 ①、布局
 ```
    <com.peakmain.ui.recyclerview.view.LoadRefreshRecyclerView
@@ -180,6 +187,9 @@ public class LoadMoreCreator extends LoadViewCreator {
 }
 ```
 #### 四、Recyclerview实现多状态布局
+##### 效果
+![RecyclerView实现多状态布局.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/RecyclerView实现多状态布局.gif)&emsp;
+##### 使用
 使用WarpRecyclerView(只能添加头部或尾部)、RefreshRecyclerView(下拉刷新)或者LoadRefreshRecyclerView（加载更多和下拉刷新）
 
 ①、自定义状态布局,一共四个属性
@@ -238,6 +248,10 @@ mRecyclerView.setOnRetryClickListener(v -> ToastUtils.showShort("正在重新请
 ```
 
 #### 五、Recyclerview的悬浮和分组
+##### 效果
+![LinearlayoutManager分组.jpg](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/LinearlayoutManager分组.jpg)&emsp;![LinearlayoutManager悬浮.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/LinearlayoutManager悬浮.gif)&emsp;
+![GridLayoutManager分组.jpg](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/GridLayoutManager分组.jpg)&emsp;![GridLayoutManager悬浮.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/GridLayoutManager悬浮.gif)&emsp;
+##### 使用
 ①、LinearLayout分组
 大家只需要适配器去继承BaseGroupRecyclerAdapter就可以了
 一共有三个方法：构造方法，converHead，convert
@@ -342,6 +356,9 @@ public class SuspenisonItemDecoration extends BaseSuspenisonItemDecoration<Group
 
 
 #### 六、ItemTouchHelper实现拖拽和删除
+##### 效果
+![ItemTouchHelp实现删除和土拖拽.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/ItemTouchHelp实现删除和土拖拽.gif)&emsp;
+##### 使用
 大家只需要继承BaseItemTouchHelper就可以了，只需要就参数传进去就好
  for example
 ```
