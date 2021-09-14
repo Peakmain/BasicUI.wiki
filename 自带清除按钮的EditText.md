@@ -1,3 +1,7 @@
+#### 效果
+![自带删除的EditText.jpg](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/自带删除的EditText.jpg)&emsp;
+
+#### 使用
 自带清除按钮的图标，并且可对删除按钮进行填色，或者对删除按钮图标进行替换
 ```
  <com.peakmain.ui.widget.AutoDeleteEditText
