@@ -1,3 +1,6 @@
+#### 效果
+![popwindow+flowlayout的使用.jpg](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/popwindow+flowlayout的使用.jpg)&emsp;
+
 #### 关于PopupWindow的封装
 ```
        new CustomPopupWindow.PopupWindowBuilder(this)
