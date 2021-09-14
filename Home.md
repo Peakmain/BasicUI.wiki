@@ -15,7 +15,7 @@
   - [GridLayoutManager的悬浮效果](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
   - [itemTouchHelper实现删除和拖拽的封装](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
   - [RecyclerView实现下拉刷新和加载更多](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
-  - [RecyclerView实现多状态布局]
+  - [RecyclerView实现多状态布局](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
 - [万能的dialog](https://github.com/Peakmain/BasicUI/wiki/Dialog的封装使用)
 - [Builder设计模式实现NavigationBar](https://github.com/Peakmain/BasicUI/wiki/NavigationBar)
 - [PopupWindow和流式布局的封装](https://github.com/Peakmain/BasicUI/wiki/PopupWindow和流式布局的封装)
