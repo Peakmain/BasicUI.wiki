@@ -8,7 +8,34 @@
 - [如何使用](https://github.com/Peakmain/BasicUI/wiki/使用方法)
 - [演示Demo效果和下载](https://github.com/Peakmain/BasicUI/wiki/演示Demo)
 #### UI组件使用
-
+- [RecyclerView的封装](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
+  - [LinearLayouManager的分组](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
+  - [GridLayoutManager的分组](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
+  - [LinearLayouManager的悬浮效果](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
+  - [GridLayoutManager的悬浮效果](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
+  - [itemTouchHelper实现删除和拖拽的封装](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
+  - [RecyclerView实现下拉刷新和加载更多](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用)
+  - [RecyclerView实现多状态布局]
+- [万能的dialog](https://github.com/Peakmain/BasicUI/wiki/Dialog的封装使用)
+- [Builder设计模式实现NavigationBar](https://github.com/Peakmain/BasicUI/wiki/NavigationBar)
+- [PopupWindow和流式布局的封装](https://github.com/Peakmain/BasicUI/wiki/PopupWindow和流式布局的封装)
+- [自带清除按钮的EditText](https://github.com/Peakmain/BasicUI/wiki/自带清除按钮的EditText)
+- [TextView和Linearlayout的封装](https://github.com/Peakmain/BasicUI/wiki/TextView和LinearLayout的封装)
+- [loading的封装](https://github.com/Peakmain/BasicUI/wiki/Loading的封装)
+- [仿老版今日头条的TableLayout](https://github.com/Peakmain/BasicUI/wiki/仿老版今日头条的TableLayout)
+- [多条目菜单筛选](https://github.com/Peakmain/BasicUI/wiki/多条目菜单筛选)
+- [图片文件选择库的封装](https://github.com/Peakmain/BasicUI/wiki/图片文件选择库的封装)
+- [图片预览库的封装](https://github.com/Peakmain/BasicUI/wiki/图片预览库的封装)
+- [选择器的封装](https://github.com/Peakmain/BasicUI/wiki/选择器的封装)
 #### 工具类使用
-
+- [ndk实现图片压缩](https://github.com/Peakmain/BasicUI/wiki/ndk实现图片压缩)
+- [有向无环图实现启动器优化](https://github.com/Peakmain/BasicUI/wiki/有向无环图实现启动器优化)
+- [OkHttp的封装](https://github.com/Peakmain/BasicUI/wiki/OkHttp的封装)
+- [Glide使用的封装](https://github.com/Peakmain/BasicUI/wiki/Glide的封装使用)
+- [文本高亮工具类的封装](https://github.com/Peakmain/BasicUI/wiki/文本高亮工具类的封装)
+- [java+native异常捕获封装](https://github.com/Peakmain/BasicUI/wiki/java+native异常捕获封装)
 #### 关于我
+- 简书：
+https://www.jianshu.com/u/3ff32f5aea98
+
+- 我的GitHub地址：[https://github.com/Peakmain](https://github.com/Peakmain)
