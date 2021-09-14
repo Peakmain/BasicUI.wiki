@@ -1,3 +1,6 @@
+#### 效果
+![dialog的使用.jpg](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/dialog的使用.jpg)&emsp;
+#### 使用
 支持从底部弹出，支持宽度全屏，可设置动画
 ```
       AlertDialog dialog = new AlertDialog.Builder(ImagePreviewActivity.this)
