@@ -1,0 +1,19 @@
+支持从底部弹出，支持宽度全屏，可设置动画
+```
+      AlertDialog dialog = new AlertDialog.Builder(ImagePreviewActivity.this)
+                .setContentView(R.layout.dialog_show_image_deal)
+                .fromButtom(true)
+                // Set click events for view
+                .setOnClickListener(R.id.bt_logout, new View.OnClickListener() {
+                    @Override
+                    public void onClick(View v) {
+                    }
+                })
+                //set animation
+                .setAnimation(R.style.dialog_from_bottom_anim)
+                //Eject from bottom
+                .fromButtom(true)
+                //set width  MATCH_PARENT
+                .setFullWidth()
+                .show();
+```
