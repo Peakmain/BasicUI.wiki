@@ -24,6 +24,10 @@ tv.setText("")
 
             })
 ```
+或者
+```
+  ImageLoader.instance?.displayImage(mContext!!,item,holder.getView(R.id.iv_image))
+```
 #### 二、关于多布局
 继承extends CommonRecyclerAdapter<T>.但是实现的方法是  
 ```
