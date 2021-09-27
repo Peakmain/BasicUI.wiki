@@ -31,21 +31,31 @@ public CommonRecyclerAdapter(Context context, List<T> data, MultiTypeSupport<T> 
 ```
 for example:
 ```
-   public SearchCityAdapter(Context context, List<SearchCityBean> data) {
-        super(context, data, new MultiTypeSupport<SearchCityBean>() {
-            @Override
-            public int getLayoutId(SearchCityBean item, int position) {
-                return R.layout.default_city_recycler_item;
-            }
-        });
+ class MultiTypeRecyclerAdapter(context: Context?, data: List<String>) : CommonRecyclerAdapter<String>(context, data, multiTypeSupport=object :MultiTypeSupport<String>{
+    override fun getLayoutId(item: String, position: Int): Int {
+        if(position%2==0&&position%3!=0){
+            return R.layout.item_recyclerview_home
+        }else if(position%3==0){
+            return R.layout.recycler_view_image
+        }
+        return R.layout.item_flow_layout
     }
-    @Override
-    public void convert(ViewHolder holder, SearchCityBean item) {
-        int itemViewType = getItemViewType(holder.getAdapterPosition());
-        if (itemViewType == R.layout.default_city_recycler_item) {
-            holder.setText(R.id.tv_city_name, item.getName());
+}){
+    override fun convert(holder: ViewHolder, item: String) {
+        val position = holder.adapterPosition
+        when {
+            position%2==0&&position%3!=0 -> {
+                holder.setText(R.id.tv_title,item)
+            }
+            position%3==0 -> {
+                ImageLoader.instance?.displayImage(mContext!!,item,holder.getView(R.id.iv_image))
+            }
+            else -> {
+                holder.setText(R.id.tv_label,item)
+            }
         }
     }
+}
 ```
 #### 三、recyclerview实现下拉刷新、加载更多和多状态布局
 ##### 效果
