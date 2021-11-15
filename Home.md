@@ -13,7 +13,7 @@
   - [GridLayoutManager的分组](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用#五recyclerview的悬浮和分组)
   - [LinearLayouManager的悬浮效果](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用#五recyclerview的悬浮和分组)
   - [GridLayoutManager的悬浮效果](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用#五recyclerview的悬浮和分组)
-  - [itemTouchHelper实现删除和拖拽的封装](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用六itemtouchhelper实现拖拽和删除)
+  - [itemTouchHelper实现删除和拖拽的封装](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用#六itemtouchhelper实现拖拽和删除)
   - [RecyclerView实现下拉刷新和加载更多](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用#三recyclerview实现下拉刷新加载更多和多状态布局)
   - [RecyclerView实现多状态布局](https://github.com/Peakmain/BasicUI/wiki/RecyclerView的封装使用#四recyclerview实现多状态布局)
 - [万能的dialog](https://github.com/Peakmain/BasicUI/wiki/Dialog的封装使用)
