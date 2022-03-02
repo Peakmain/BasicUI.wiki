@@ -72,5 +72,10 @@
         <attr name="shapeLlRadius" format="dimension|reference" />
         <attr name="shapeLlStartColor" format="color|reference" />
         <attr name="shapeLlEndColor" format="color|reference" />
+        <!--四周的圆角-->
+        <attr name="shapeLlTopLeftRadius" format="dimension|reference" />
+        <attr name="shapeLlTopRightRadius" format="dimension|reference" />
+        <attr name="shapeLlBottomLeftRadius" format="dimension|reference" />
+        <attr name="shapeLlBottomRightRadius" format="dimension|reference" />
     </declare-styleable>
 ```
