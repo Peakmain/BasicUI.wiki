@@ -1,5 +1,3 @@
-#### 架构
-![image.png](https://upload-images.jianshu.io/upload_images/9387746-aa23b776ab1f3a3a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 #### 使用
 - 简单使用
 ```
@@ -20,4 +18,8 @@ ImageLoader.getInstance().displayImage(this,data.get(4).getUrl(),mImageView,800,
 - 切换图片加载库
 ```
 ImageLoader.getInstance().exchangeImageLoader(切换的库)
+```
+- 设置user-agent
+```
+  ImageLoader.instance.userAgent("自定义UserAgent")
 ```
