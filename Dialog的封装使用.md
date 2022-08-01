@@ -20,3 +20,24 @@
                 .setFullWidth()
                 .show();
 ```
+或
+```
+       AlertDialog dialog = new AlertDialog.Builder(ImagePreviewActivity.this)
+                                    .setContentView(R.layout.dialog_show_image_deal)
+                                    .fromButtom(true)
+                                    // Set click events for view
+                                    .addOnClickListener(R.id.bt_logout, new Function1<AlertDialog, Unit>() {
+                                        @Override
+                                        public Unit invoke(AlertDialog alertDialog) {
+                                            //alertDialog
+                                            return null;
+                                        }
+                                    })
+                                    //set animation
+                                    .setAnimation(R.style.dialog_from_bottom_anim)
+                                    //Eject from bottom
+                                    .fromButtom(true)
+                                    //set width  MATCH_PARENT
+                                    .setFullWidth()
+                                    .show();
+```
