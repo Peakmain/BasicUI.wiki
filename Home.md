@@ -31,7 +31,6 @@
 - [OkHttp的封装](https://github.com/Peakmain/BasicUI/wiki/OkHttp的封装)
 - [Glide使用的封装](https://github.com/Peakmain/BasicUI/wiki/Glide的封装使用)
 - [文本高亮工具类的封装](https://github.com/Peakmain/BasicUI/wiki/文本高亮工具类的封装)
-- [java+native异常捕获封装](https://github.com/Peakmain/BasicUI/wiki/java+native异常捕获封装)
 #### 关于我
 - 简书：
 https://www.jianshu.com/u/3ff32f5aea98
