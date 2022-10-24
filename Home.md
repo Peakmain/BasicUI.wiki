@@ -20,7 +20,7 @@
 - [Builder设计模式实现NavigationBar](https://github.com/Peakmain/BasicUI/wiki/NavigationBar)
 - [PopupWindow和流式布局的封装](https://github.com/Peakmain/BasicUI/wiki/PopupWindow和流式布局的封装)
 - [自带清除按钮的EditText](https://github.com/Peakmain/BasicUI/wiki/自带清除按钮的EditText)
-- [TextView和Linearlayout的封装](https://github.com/Peakmain/BasicUI/wiki/TextView和LinearLayout的封装)
+- [TextView、Linearlayout和ConstraintLayout的封装](https://github.com/Peakmain/BasicUI/wiki/TextView和LinearLayout的封装)
 - [loading的封装](https://github.com/Peakmain/BasicUI/wiki/Loading的封装)
 - [仿老版今日头条的TableLayout](https://github.com/Peakmain/BasicUI/wiki/仿老版今日头条的TableLayout)
 - [多条目菜单筛选](https://github.com/Peakmain/BasicUI/wiki/多条目菜单筛选)
