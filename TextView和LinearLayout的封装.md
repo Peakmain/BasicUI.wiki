@@ -79,3 +79,35 @@
         <attr name="shapeLlBottomRightRadius" format="dimension|reference" />
     </declare-styleable>
 ```
+#### ShapeConstraintLayout
+使用
+```
+<com.peakmain.ui.widget.ShapeConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/dimen_150"
+    android:paddingBottom="@dimen/dimen_150"
+    app:shapeClBackgroundColor="@color/white"
+    app:shapeClTopLeftRadius="@dimen/dimen_4"
+    app:shapeClTopRightRadius="@dimen/dimen_4">
+```
+一共有以下属性
+```
+    <declare-styleable name="ShapeConstraintLayout">
+
+        <attr name="shapeClStrokeWidth" format="dimension|reference" />
+        <attr name="shapeClStrokeColor" format="color|reference" />
+        <!--background color-->
+        <attr name="shapeClBackgroundColor" format="color|reference" />
+        <!--background radius-->
+        <attr name="shapeClRadius" format="dimension|reference" />
+        <attr name="shapeClStartColor" format="color|reference" />
+        <attr name="shapeClEndColor" format="color|reference" />
+        <!--四周的圆角-->
+        <attr name="shapeClTopLeftRadius" format="dimension|reference" />
+        <attr name="shapeClTopRightRadius" format="dimension|reference" />
+        <attr name="shapeClBottomLeftRadius" format="dimension|reference" />
+        <attr name="shapeClBottomRightRadius" format="dimension|reference" />
+    </declare-styleable>
+```
