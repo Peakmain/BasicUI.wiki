@@ -5,7 +5,7 @@
 ```
       AlertDialog dialog = new AlertDialog.Builder(ImagePreviewActivity.this)
                 .setContentView(R.layout.dialog_show_image_deal)
-                .fromButtom(true)
+                .fromBottom(true)
                 // Set click events for view
                 .setOnClickListener(R.id.bt_logout, new View.OnClickListener() {
                     @Override
