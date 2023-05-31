@@ -45,8 +45,13 @@
         </attr>
         <!--是否开启点击后动画效果 默认false-->
         <attr name="shapeTvActiveMotion" format="boolean" />
-        <!--按下去后文字颜色-->
+        <!--按下后的背景颜色,也就是android:status_pressed功能-->
         <attr name="shapeTvPressedColor" format="color|reference" />
+        <!--四周的圆角-->
+        <attr name="shapeTvTopLeftRadius" format="dimension|reference" />
+        <attr name="shapeTvTopRightRadius" format="dimension|reference" />
+        <attr name="shapeTvBottomLeftRadius" format="dimension|reference" />
+        <attr name="shapeTvBottomRightRadius" format="dimension|reference" />
     </declare-styleable>
 ```
 #### ShapeLinearLayout
