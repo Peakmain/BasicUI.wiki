@@ -11,6 +11,19 @@
 ```
  ImageLoader.getInstance().displayImageRound(this, data.get(2).getUrl(), mImageView,50 ,0);
 ```
+- 指定四角为圆角
+```
+       ImageLoader.instance.displayImageRound(
+                            item.image,
+                            imageView,
+                            R.drawable.icon_loading,
+                            leftTop = true,
+                            rightTop = true,
+                            leftBottom = false,
+                            false,
+                            SizeUtils.dp2px(8f).toFloat()//圆角大小
+                        )
+```
 - 指定图片的大小
 ```
 ImageLoader.getInstance().displayImage(this,data.get(4).getUrl(),mImageView,800,800,0);
