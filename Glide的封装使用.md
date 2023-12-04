@@ -11,7 +11,7 @@
 ```
  ImageLoader.getInstance().displayImageRound(this, data.get(2).getUrl(), mImageView,50 ,0);
 ```
-- 指定四角为圆角
+- 指定每个角是否需要圆角，设置它们为 true 或 false 来控制四个角是否圆角化
 ```
        ImageLoader.instance.displayImageRound(
                             item.image,
