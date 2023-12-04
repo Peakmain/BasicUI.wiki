@@ -54,6 +54,8 @@
         <attr name="shapeTvBottomRightRadius" format="dimension|reference" />
     </declare-styleable>
 ```
+##### TextView和ShapeTextView设置圆角代码区别
+![image](https://github.com/Peakmain/BasicUI/assets/26482737/dc4c2ae8-cd24-40bd-beaa-5173ebdbfd99)
 #### ShapeLinearLayout
 使用
 ```
