@@ -26,6 +26,7 @@
 - [多条目菜单筛选](https://github.com/Peakmain/BasicUI/wiki/多条目菜单筛选)
 - [选择器的封装](https://github.com/Peakmain/BasicUI/wiki/选择器的封装)
 - [自定义键盘](https://github.com/Peakmain/BasicUI/wiki/自定义键盘)
+- [自定义支付密码输入框](https://github.com/Peakmain/BasicUI/wiki/自定义密码输入框)
 #### 工具类使用
 - [ndk实现图片压缩](https://github.com/Peakmain/BasicUI/wiki/ndk实现图片压缩)
 - [有向无环图实现启动器优化](https://github.com/Peakmain/BasicUI/wiki/有向无环图实现启动器优化)
