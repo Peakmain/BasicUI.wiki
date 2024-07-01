@@ -1,5 +1,6 @@
 #### 效果
-![dialog的使用.jpg](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/dialog的使用.jpg)&emsp;
+![dialog的使用](https://github.com/Peakmain/BasicUI/assets/26482737/60d76935-3867-4c83-b6bd-68d14767b694)
+
 #### 使用
 支持从底部弹出，支持宽度全屏，可设置动画
 ```
