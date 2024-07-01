@@ -1,5 +1,5 @@
 #### 效果
-![popwindow+flowlayout的使用.jpg](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/popwindow+flowlayout的使用.jpg)&emsp;
+![popwindow+flowlayout的使用](https://github.com/Peakmain/BasicUI/assets/26482737/5c1a18a9-50dd-47bf-8548-527a6b23b33a)
 
 #### 关于PopupWindow的封装
 ```
