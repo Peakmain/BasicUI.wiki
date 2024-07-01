@@ -1,5 +1,5 @@
 #### 效果
-![](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/仿今日头条的TableLayout.gif)
+![仿今日头条的TableLayout](https://github.com/Peakmain/BasicUI/assets/26482737/604c593f-a036-4b91-a118-eb99986a2781)
 
 #### 使用
 第一步：自定义自己的TableLayout继承BaseTabLayout<T>将泛型换成自己的实体类就可以了
