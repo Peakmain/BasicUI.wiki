@@ -1,5 +1,5 @@
 #### 效果
-![加载loading.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/加载loading.gif)&emsp;
+![加载loading](https://github.com/Peakmain/BasicUI/assets/26482737/e648337b-9198-4d82-ba55-b823af0502bd)
 #### 花束加载loading效果
 两种方式：
 1、大家在布局中使用
