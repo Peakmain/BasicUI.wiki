@@ -1,5 +1,6 @@
 #### 效果
-![图片压缩.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/图片压缩.gif)&emsp;
+![图片压缩](https://github.com/Peakmain/BasicUI/assets/26482737/e772a8f8-7fbf-4cb2-8f38-e2bff792df2f)
+
 #### 使用
 因为我现在只编译了arm64-v8a、armeabi-v7a、x86三个的libjpeg的so，所以大家需要在app项目中添加
 ```
