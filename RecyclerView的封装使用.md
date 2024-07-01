@@ -63,8 +63,8 @@ for example:
 ```
 #### 三、recyclerview实现下拉刷新、加载更多和多状态布局
 ##### 效果
-![RecyclerView实现下拉刷新和加载1.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/RecyclerView实现下拉刷新和加载1.gif)&emsp;
-![RecyclerView实现下拉刷新和加载更多2.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/RecyclerView实现下拉刷新和加载更多2.gif)&emsp;!
+![RecyclerView实现下拉刷新和加载1](https://github.com/Peakmain/BasicUI/assets/26482737/84aa3b54-ec90-48f8-85a8-0c6ed79af5b9)
+![RecyclerView实现下拉刷新和加载更多2](https://github.com/Peakmain/BasicUI/assets/26482737/2719c91c-78be-4cfa-a850-d1ebfc944952)
 
 ##### 使用
 ①、布局
@@ -202,7 +202,8 @@ public class LoadMoreCreator extends LoadViewCreator {
 ```
 #### 四、Recyclerview实现多状态布局
 ##### 效果
-![RecyclerView实现多状态布局.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/RecyclerView实现多状态布局.gif)&emsp;
+![RecyclerView实现多状态布局](https://github.com/Peakmain/BasicUI/assets/26482737/62186a30-4c9e-456e-9378-4ed21a22a28c)
+
 ##### 使用
 使用WarpRecyclerView(只能添加头部或尾部)、RefreshRecyclerView(下拉刷新)或者LoadRefreshRecyclerView（加载更多和下拉刷新）
 
@@ -263,8 +264,12 @@ mRecyclerView.setOnRetryClickListener(v -> ToastUtils.showShort("正在重新请
 
 #### 五、Recyclerview的悬浮和分组
 ##### 效果
-![LinearlayoutManager分组.jpg](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/LinearlayoutManager分组.jpg)&emsp;![LinearlayoutManager悬浮.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/LinearlayoutManager悬浮.gif)&emsp;
-![GridLayoutManager分组.jpg](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/GridLayoutManager分组.jpg)&emsp;![GridLayoutManager悬浮.gif](https://github.com/Peakmain/BasicUI/blob/androidx/img-preview/GridLayoutManager悬浮.gif)&emsp;
+![LinearlayoutManager悬浮](https://github.com/Peakmain/BasicUI/assets/26482737/4ae1237c-99ad-43c0-80d8-236ce96a0cc5)
+![LinearlayoutManager分组](https://github.com/Peakmain/BasicUI/assets/26482737/546a3ab4-3084-4e96-b941-8b6331505453)
+![ItemTouchHelp实现删除和土拖拽](https://github.com/Peakmain/BasicUI/assets/26482737/5db10a1f-7fb0-4224-836b-e8f27fb8cad8)
+![GridLayoutManager悬浮](https://github.com/Peakmain/BasicUI/assets/26482737/cf0b7384-24dd-44a8-8912-2a301ee3c505)
+![GridLayoutManager分组](https://github.com/Peakmain/BasicUI/assets/26482737/2c9e8cb6-9b3d-46f3-b20e-54f12b0fda58)
+
 ##### 使用
 ①、LinearLayout分组
 大家只需要适配器去继承BaseGroupRecyclerAdapter就可以了
