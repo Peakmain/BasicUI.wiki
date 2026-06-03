@@ -33,7 +33,7 @@
 - [OkHttp的封装](https://github.com/Peakmain/BasicUI/wiki/OkHttp的封装)
 - [Glide使用的封装](https://github.com/Peakmain/BasicUI/wiki/Glide的封装使用)
 - [文本高亮工具类的封装](https://github.com/Peakmain/BasicUI/wiki/文本高亮工具类的封装)
-- [TopToastUtils 顶部Toast提示组件](https://github.com/Peakmain/BasicUI/wiki/TopToastUtils 顶部Toast提示组件)
+- [TopToastUtils 顶部Toast提示组件](https://github.com/Peakmain/BasicUI/wiki/TopToastUtils)
 #### 关于我
 - 简书：
 https://www.jianshu.com/u/3ff32f5aea98
